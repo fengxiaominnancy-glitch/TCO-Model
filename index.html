@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AI经济模型平台</title>
+  <style>
+    :root{--bg:#f6f7f9;--panel:#fff;--ink:#101828;--muted:#667085;--line:#e4e7ec;--blue:#2563eb;--green:#039855;--purple:#7c3aed;--orange:#d97706}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 Inter,"Segoe UI","Microsoft YaHei",sans-serif}.shell{max-width:1240px;margin:auto;padding:28px 22px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:24px}.logo{display:grid;place-items:center;width:42px;height:42px;border-radius:10px;background:#101828;color:white;font-weight:700}.brand h1{margin:0;font-size:22px}
+    .demo-entry{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 18px;padding:15px 17px;background:#eef4ff;border:1px solid #c7d7fe;border-radius:10px}.demo-entry strong{display:block}.demo-entry span{display:block;color:var(--muted);font-size:12px}.demo-entry a{white-space:nowrap;text-decoration:none;background:#101828;color:white;padding:9px 13px;border-radius:7px}
+    .modules{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;min-height:195px;box-shadow:0 6px 20px rgba(16,24,40,.05)}.tag{font-size:11px;color:var(--c);font-weight:600;letter-spacing:.05em;text-transform:uppercase}.card h3{font-size:20px;margin:8px 0 10px}.card ul{margin:0 0 18px;padding-left:18px;color:#344054}.card a{margin-top:auto;align-self:flex-start;text-decoration:none;background:#101828;color:white;border-radius:7px;padding:9px 13px}
+    .flow{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.flow h3{margin:0 0 15px}.steps{display:grid;grid-template-columns:repeat(7,auto);align-items:center;gap:10px}.node{padding:12px;border-radius:8px;background:#f8fafc;border:1px solid var(--line);text-align:center}.arrow{color:#98a2b3;font-size:20px}@media(max-width:800px){.modules{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}}@media(max-width:520px){.demo-entry{align-items:flex-start;flex-direction:column}.demo-entry a{white-space:normal}}
+  </style>
+</head>
+<body><main class="shell">
+  <div class="brand"><div class="logo">AI</div><div><h1>AI经济模型平台</h1></div></div>
+  <section class="demo-entry"><div><strong>NVL72示例演算</strong><span>预填一组公开拓扑锚点和标记清楚的假设值，沿四个模型逐步查看计算过程。</span></div><a href="accelerator.html?example=nvl72&step=1">开始示例演算 →</a></section>
+  <section class="modules">
+    <article class="card" style="--c:var(--blue)"><div class="tag">Product Cost</div><h3>加速器成本模型</h3><ul><li>晶圆与裸片成本</li><li>HBM、封装、板级与制造</li><li>NRE摊销和目标售价</li></ul><a href="accelerator.html">进入模型</a></article>
+    <article class="card" style="--c:var(--green)"><div class="tag">Infrastructure</div><h3>系统BOM与TCO</h3><ul><li>组件数量与采购价值量</li><li>供应商、来源和置信度</li><li>基础设施生命周期成本</li></ul><a href="system-bom.html">进入模型</a></article>
+    <article class="card" style="--c:var(--purple)"><div class="tag">Token Supply</div><h3>AI Cloud Token Mode</h3><ul><li>Token产能与可销售量</li><li>单位COGS与产品定价</li><li>TaaS收入和贡献利润</li></ul><a href="token-mode.html">进入模型</a></article>
+    <article class="card" style="--c:var(--orange)"><div class="tag">Token Demand</div><h3>Tokenomics需求模型</h3><ul><li>客户分群与Token需求</li><li>价格、增长和留存</li><li>收入与容量约束</li></ul><a href="tokenomics.html">进入模型</a></article>
+  </section>
+  <section class="flow"><h3>推荐数据流</h3><div class="steps"><div class="node">加速器成本<br><small>成本结果</small></div><div class="arrow">→</div><div class="node">系统BOM/TCO<br><small>成本快照</small></div><div class="arrow">→</div><div class="node">Token Mode<br><small>Token经营结果</small></div><div class="arrow">→</div><div class="node">Tokenomics<br><small>需求与收入</small></div></div></section>
+</main></body></html>
